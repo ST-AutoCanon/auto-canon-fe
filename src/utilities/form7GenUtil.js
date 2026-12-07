@@ -883,11 +883,11 @@ async function generateForm7(form7Data, footerData) {
       //   Type_of_Shock_absorbers_front_list
       // );
       const Type_of_Shock_absorbers_rear = {
-        supplier: supplierName,
-        value:
-          vehDesc?.Rear_Suspension?.properties
-            ?.Type_of_Shock_absorbers_provided_at_the_Rear?.value,
-      };
+  supplier: supplierName,
+  value:
+    vehDesc?.Rear_Suspension?.properties
+      ?.Type_of_Shock_absorbers_provided_at_the_front_and_Rear?.value,
+};
       Type_of_Shock_absorbers_rear_list.push(Type_of_Shock_absorbers_rear);
        const Type_of_springs_front = {
         supplier: supplierName,
@@ -898,11 +898,11 @@ async function generateForm7(form7Data, footerData) {
       Type_of_springs_front_list.push(Type_of_springs_front);
 
       const Type_of_springs_rear = {
-        supplier: supplierName,
-        value:
-          vehDesc?.Rear_Suspension?.properties
-            ?.Type_of_springs_provided_at_Rear?.value,
-      };
+  supplier: supplierName,
+  value:
+    vehDesc?.Rear_Suspension?.properties
+      ?.Type_of_springs_provided_at_front_and_Rear?.value,
+};
       Type_of_springs_rear_list.push(Type_of_springs_rear);
 
       const Antiroll_bar_front = {

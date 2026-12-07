@@ -11,55 +11,55 @@ let docSealImage;
 const prefixPattern = /^(M\/s\.?|m\/s\.?)\s*/i;
 function normalizeMsPrefix(rowString) {
     return rowString
-      .split("|")
-      .map(part => {
-        let trimmed = part.trim();
-        if (!trimmed || trimmed.toLowerCase() === "na") return trimmed;
-  
-        if (prefixPattern.test(trimmed)) {
-          const rest = trimmed.replace(prefixPattern, "").trim();
-          return `M/s. ${rest}`;
-        }
-  
-        return `M/s. ${trimmed}`;
-      })
-      .join(" | ");
-  }
-  function normalizeWithUnit(rowString, unit) {
+        .split("|")
+        .map(part => {
+            let trimmed = part.trim();
+            if (!trimmed || trimmed.toLowerCase() === "na") return trimmed;
+
+            if (prefixPattern.test(trimmed)) {
+                const rest = trimmed.replace(prefixPattern, "").trim();
+                return `M/s. ${rest}`;
+            }
+
+            return `M/s. ${trimmed}`;
+        })
+        .join(" | ");
+}
+function normalizeWithUnit(rowString, unit) {
     return String(rowString)
-      .split("|")
-      .map(part => {
-        let trimmed = part.trim();
-        if (!trimmed || trimmed.toLowerCase() === "na") return trimmed;
-        return `${trimmed} ${unit}`;
-      })
-      .join(" | ");
-  }
-  
-  const SQ_CM_MM = 'Square cm/mm';
-  const KG = 'kg';
-  const INCH_MM = 'Inch/mm';
-  const KG_CM2_KPA_PSI = 'kg/cm² /kPa /psi';
-  const V = 'V';
-  const MM = 'mm';
-  const MM_SQ = 'mm Sq';
-  const CM_SQ = 'Cm Sq.';
-  const PERCENT_OR_DEGREE = '% OR °(Degree)';
-  const VOLTS = 'Volts';
-  const RPM = 'RPM';
-  const RPM_KM_H = 'RPM & Km/h';
-  const KW = 'Kw';
-  const KM = 'Km';
-  const KM_H = 'Km/h';
-  const AH = 'Ah';
-  const KWH = 'kWh';
-  const VOLTS_HERTZ = 'Volts & Hertz';
-  const VOLTS_AMPS = 'Volts & Amps';
-  const MINUTES_HOURS = 'Minutes/Hours';
-  const AMPS = 'Amps';
-  const MS = 'ms';
-  const W_H_KM = 'W-H/Km';
-  const DEGREES = 'Degrees';
+        .split("|")
+        .map(part => {
+            let trimmed = part.trim();
+            if (!trimmed || trimmed.toLowerCase() === "na") return trimmed;
+            return `${trimmed} ${unit}`;
+        })
+        .join(" | ");
+}
+
+const SQ_CM_MM = 'Square cm/mm';
+const KG = 'kg';
+const INCH_MM = 'Inch/mm';
+const KG_CM2_KPA_PSI = 'kg/cm� /kPa /psi';
+const V = 'V';
+const MM = 'mm';
+const MM_SQ = 'mm Sq';
+const CM_SQ = 'Cm Sq.';
+const PERCENT_OR_DEGREE = '% OR �(Degree)';
+const VOLTS = 'Volts';
+const RPM = 'RPM';
+const RPM_KM_H = 'RPM & Km/h';
+const KW = 'Kw';
+const KM = 'Km';
+const KM_H = 'Km/h';
+const AH = 'Ah';
+const KWH = 'kWh';
+const VOLTS_HERTZ = 'Volts & Hertz';
+const VOLTS_AMPS = 'Volts & Amps';
+const MINUTES_HOURS = 'Minutes/Hours';
+const AMPS = 'Amps';
+const MS = 'ms';
+const W_H_KM = 'W-H/Km';
+const DEGREES = 'Degrees';
 function readList(itemsListName, form1Adata, footerData, tableNo = 1) {
 
     // if (dStrapRows) {
@@ -69,26 +69,35 @@ function readList(itemsListName, form1Adata, footerData, tableNo = 1) {
     //     vehicle_Type = 3;
     //     console.log('false it is three wheeler', handholdStrap3wheeler_Rows)
     // }
-   const isTwoWheeler = dStrapRows && dStrapRows.toString().trim() !== "";
-const isThreeWheeler = handholdStrap3wheeler_Rows && handholdStrap3wheeler_Rows.toString().trim() !== "";
 
-if (isTwoWheeler && isThreeWheeler) {
-    vehicle_Type = 3;  // If both are present, create table
-} else if (isTwoWheeler) {
-    vehicle_Type = 2;  // Only Two-Wheeler, no table
-} else {
-    vehicle_Type = 3;  // Either Three-Wheeler is present or both are absent, create table
-}
+
+
+    //     const isTwoWheeler = !!dStrapRows;  // Truthy check for Two-Wheeler
+    // const isThreeWheeler = !!handholdStrap3wheeler_Rows;  // Truthy check for Three-Wheeler
+    const isTwoWheeler = dStrapRows && dStrapRows.toString().trim() !== "";
+    const isThreeWheeler = handholdStrap3wheeler_Rows && handholdStrap3wheeler_Rows.toString().trim() !== "";
+
+    if (isTwoWheeler && isThreeWheeler) {
+        vehicle_Type = 3;  // If both are present, create table
+        // console.log('If both are present, create table')
+    } else if (isTwoWheeler) {
+        vehicle_Type = 2;  // Only Two-Wheeler, no table
+        // console.log('Only Two-Wheeler, no table')
+    } else {
+        vehicle_Type = 3;  // Either Three-Wheeler is present or both are absent, create table
+        // console.log('3 Either Three-Wheeler is present or both are absent, create table')
+    }
     const dataOfFooterr = footerData.footerData.SealSign.properties;
-    
 
+
+    //updated once
     const fileName = dataOfFooterr.Upload_Seal.file_name;
-
     const API_URL = process.env.REACT_APP_BASE_URL.replace(/\/$/, "");
 
      const imageUrl = `${API_URL}/files/downloads/${fileName}`;  // Use the correct backend port
     // console.log("Image loaded successfully:", fileName);
-////
+
+    ////
 
     // Fetch the image as a Blob
     fetch(imageUrl)
@@ -124,33 +133,56 @@ if (isTwoWheeler && isThreeWheeler) {
         });
 
     fetch(itemsListName).then(response => response.text()).then(responseText => {
-        console.log('dStrapRows:', dStrapRows);
-        console.log('handholdStrap3wheeler_Rows:', handholdStrap3wheeler_Rows);
+        // console.log('dStrapRows:', dStrapRows);
+        // console.log('handholdStrap3wheeler_Rows:', handholdStrap3wheeler_Rows);
+
         if (responseText) {
-            const lines = responseText.split("\n");
-            if (lines && lines.length > 0) {
+            const lines = responseText
+                .split(/\r?\n/)
+                .filter((line) => line.trim() !== "");
+
+            if (lines.length > 0) {
                 generateRows(lines, tableNo, itemsListName, form1Adata);
+
                 if (itemsListName.indexOf("_List1") > 0) {
-                    readList('./Form1A_List2.csv', form1Adata, footerData, tableNo);
-                }
-                else if (itemsListName.indexOf("_List2") > 0) {
-                    readList('./Form1A_List3.csv', form1Adata, footerData, 2);
-                }
-                else if (itemsListName.indexOf("_List3") > 0) {
-                    readList('./Form1A_List4.csv', form1Adata, footerData, 3);
-                }
-                else if (itemsListName.indexOf("_List4") > 0) {
-                    readList('./Form1A_List5.csv', form1Adata, footerData, 3);
-                }
-                else {
+                    readList(
+                        "./Form1A_List2.csv",
+                        form1Adata,
+                        footerData,
+                        tableNo
+                    );
+                } else if (itemsListName.indexOf("_List2") > 0) {
+                    readList(
+                        "./Form1A_List3.csv",
+                        form1Adata,
+                        footerData,
+                        2
+                    );
+                } else if (itemsListName.indexOf("_List3") > 0) {
+                    readList(
+                        "./Form1A_List4.csv",
+                        form1Adata,
+                        footerData,
+                        3
+                    );
+                } else if (itemsListName.indexOf("_List4") > 0) {
+                    readList(
+                        "./Form1A_List5.csv",
+                        form1Adata,
+                        footerData,
+                        3
+                    );
+                } else {
                     fillAndDownload(form1Adata, footerData);
                 }
             }
         }
+
     })
 }
 
 function generateRows(lines, tableNo = 1, itemsListName = "List", form1Adata) {
+
 
     // Initialize lists for Front_Tyre  
     let frontTyreLadenList = [];
@@ -288,6 +320,8 @@ function generateRows(lines, tableNo = 1, itemsListName = "List", form1Adata) {
     let anyOtherTyreCategCompatibleRows = normalizeWithUnit(anyOtherTyreCategCompatibleRows1, MM);
 
     let styleName = "table1Header";
+
+
     if (itemsListName.indexOf("List2") > 0) {
         styleName = "paragrapgBold";
         const tyreVariantRow = new TableRow({
@@ -564,105 +598,7 @@ function generateRows(lines, tableNo = 1, itemsListName = "List", form1Adata) {
             ]
         });
 
-        // Updated code: Mapping Rear Tyre data and pushing to table
-        // const tyreVariantRow2 = new TableRow({
-        //     children: [
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Paragraph({
-        //                     style: "TableBoldTitle",
-        //                     children: [
-        //                         new TextRun({
-        //                             text: "Rear"
-        //                         })
-        //                     ]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: rearTyreLadenRows && rearTyreLadenRows.length > 0 ? rearTyreLadenRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: rearTyreUnladenDriverRows && rearTyreUnladenDriverRows.length > 0 ? rearTyreUnladenDriverRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: rearTyreWheelCombSizeRows && rearTyreWheelCombSizeRows.length > 0 ? rearTyreWheelCombSizeRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: rearTyreMinSpeedCategoryRows && rearTyreMinSpeedCategoryRows.length > 0 ? rearTyreMinSpeedCategoryRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: rearTyreMinLoadCapIndexRows && rearTyreMinLoadCapIndexRows.length > 0 ? rearTyreMinLoadCapIndexRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: rearTyreCategCompatibleRows && rearTyreCategCompatibleRows.length > 0 ? rearTyreCategCompatibleRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         })
-        //     ]
-        // });
+
         const tyreVariantRow2 = new TableRow({
             children: [
                 new TableCell({
@@ -781,105 +717,6 @@ function generateRows(lines, tableNo = 1, itemsListName = "List", form1Adata) {
                 }),
             ]
         });
-        // Updated code: Mapping Any Other Tyre data and pushing to table 
-        // const tyreVariantRow3 = new TableRow({
-        //     children: [
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Paragraph({
-        //                     style: "TableBoldTitle",
-        //                     children: [
-        //                         new TextRun({
-        //                             text: "Any Other"
-        //                         })
-        //                     ]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: anyOtherTyreLadenRows && anyOtherTyreLadenRows.length > 0 ? anyOtherTyreLadenRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: anyOtherTyreUnladenDriverRows && anyOtherTyreUnladenDriverRows.length > 0 ? anyOtherTyreUnladenDriverRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: anyOtherTyreWheelCombSizeRows && anyOtherTyreWheelCombSizeRows.length > 0 ? anyOtherTyreWheelCombSizeRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: anyOtherTyreMinSpeedCategoryRows && anyOtherTyreMinSpeedCategoryRows.length > 0 ? anyOtherTyreMinSpeedCategoryRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: anyOtherTyreMinLoadCapIndexRows && anyOtherTyreMinLoadCapIndexRows.length > 0 ? anyOtherTyreMinLoadCapIndexRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         }),
-        //         new TableCell({
-        //             width: {
-        //                 size: 1000,
-        //                 type: WidthType.DXA
-        //             },
-        //             children: [
-        //                 new Table({
-        //                     rows: anyOtherTyreCategCompatibleRows && anyOtherTyreCategCompatibleRows.length > 0 ? anyOtherTyreCategCompatibleRows : [new TableRow({
-        //                         children: [new TableCell({ children: [new Paragraph({ text: ' ' })] })]
-        //                     })]
-        //                 })
-        //             ]
-        //         })
-        //     ]
-        // });
 
         const tyreVariantRow3 = new TableRow({
             children: [
@@ -2180,7 +2017,7 @@ function generateForm1A(form1Adata, footerData) {
             )
         ]
     });
-    form1ATable1RowsList=[];
+    form1ATable1RowsList = [];
     form1ATable1RowsList.push(headerRow);
 
     const headerRowTable2 = new TableRow({
@@ -2209,7 +2046,7 @@ function generateForm1A(form1Adata, footerData) {
             )
         ]
     });
-    form1ATable2RowsList=[];
+    form1ATable2RowsList = [];
     form1ATable2RowsList.push(headerRowTable2);
     // if (dStrapRows && dStrapRows.length > 0) {
     // if (
@@ -2244,7 +2081,7 @@ function generateForm1A(form1Adata, footerData) {
             )
         ]
     });
-    form1ATable3RowsList=[];
+    form1ATable3RowsList = [];
     form1ATable3RowsList.push(headerRowTable3);
     // }
     multiSupplierDataList = populateMultiSupData(form1Adata);
@@ -2257,15 +2094,15 @@ function fillAndDownload(form1Adata, footerData) {
     if (typeof homologation_Engg_Name === 'string' && homologation_Engg_Name.trim().length > 0) {
         let trimmedName = homologation_Engg_Name.trim();
         homologation_Engg_Name = `Mr/Mrs. ${trimmedName[0].toUpperCase()}${trimmedName.slice(1)}`;
-      }
-      // Manufacturer Name
-let manufacturer_Name = dataOfFooter.Manufacture_Name.value;
-if (typeof manufacturer_Name === 'string' && manufacturer_Name.trim().length > 0) {
-    let trimmedManu = manufacturer_Name.trim();
-    manufacturer_Name = `M/s. ${trimmedManu[0].toUpperCase()}${trimmedManu.slice(1)}`;
-}
-const today = new Date();
-const formattedDate = today.toLocaleDateString("en-GB");
+    }
+    // Manufacturer Name
+    let manufacturer_Name = dataOfFooter.Manufacture_Name.value;
+    if (typeof manufacturer_Name === 'string' && manufacturer_Name.trim().length > 0) {
+        let trimmedManu = manufacturer_Name.trim();
+        manufacturer_Name = `M/s. ${trimmedManu[0].toUpperCase()}${trimmedManu.slice(1)}`;
+    }
+    const today = new Date();
+    const formattedDate = today.toLocaleDateString("en-GB");
     const form1ADocument = new Document({
         styles: {
             paragraphStyles: [
@@ -2379,7 +2216,8 @@ const formattedDate = today.toLocaleDateString("en-GB");
                     //         size: "12pt"
                     //     }
                     // ),
-                     ...(vehicle_Type === 3
+
+                    ...(vehicle_Type === 3
                         ? [
                             new Table({
                                 columnWidths: [7000, 3000],
@@ -2388,6 +2226,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                             }),
                         ]
                         : []),
+
                     new Paragraph("\n\n"),
                     new Paragraph({
                         children: [
@@ -2526,271 +2365,13 @@ const formattedDate = today.toLocaleDateString("en-GB");
 
 
                     new Paragraph("\n\n"),
-                    // ...(vehicle_Type && vehicle_Type === 3
-                    //     ? [
-                    //         new Table({
-                    //             columnWidths: [7000, 3000],
-                    //             rows: form1ATable3RowsList,
-                    //             size: "12pt",
-                    //         }),
-                    //     ]
-                    //     : []),
-
-                    // ...(vehicle_Type === 3
-                    //     ? [
-                    //         new Table({
-                    //             columnWidths: [7000, 3000],
-                    //             rows: form1ATable3RowsList,
-                    //             size: "12pt",
-                    //         }),
-                    //     ]
-                    //     : [])
-
-                    // new Paragraph("\n\n"),
-                    // new Table(
-                    //     {
-                    //         columnWidths: [7000, 3000],
-                    //         rows: form1ATable3RowsList,
-                    //         size: "12pt"
-                    //     }
-                    // ),
-                    // new Paragraph("\n\n"),
-                    // ...(
-                    //     !(
-                    //         (Array.isArray(dStrapRows) && dStrapRows.length > 0) && // dStrapRows is present
-                    //         !(Array.isArray(handholdStrap3wheeler_Rows) && handholdStrap3wheeler_Rows.length > 0) // handholdStrap3wheeler_Rows is NOT present
-                    //     )
-
-                    //         ?
-
-                    //  [
-                    //     new Table({
-                    //         columnWidths: [7000, 3000],
-                    //         rows: form1ATable3RowsList,
-                    //         size: "12pt",
-                    //     }),
-                    // ]
-                    // : []
 
 
-                    //         (
-                    //             console.log("Table dStrapRows inside :",dStrapRows),
-                    //             console.log(
-                    //                 !(
-                    //                     (Array.isArray(dStrapRows) && dStrapRows.length > 0) &&
-                    //                     !(Array.isArray(handholdStrap3wheeler_Rows) && handholdStrap3wheeler_Rows.length > 0)
-                    //                 )
-                    //             ),
-                    //             []
-
-                    //             // [
-                    //             //     new Table({
-                    //             //         columnWidths: [7000, 3000],
-                    //             //         rows: form1ATable3RowsList,
-                    //             //         size: "12pt",
-                    //             //     }),
-                    //             // ]
-                    //         )
-                    //         : (
-                    //             console.log("Table dStrapRows:",dStrapRows),
-                    //             // []
-                    //              [
-                    //                 new Table({
-                    //                     columnWidths: [7000, 3000],
-                    //                     rows: form1ATable3RowsList,
-                    //                     size: "12pt",
-                    //                 }),
-                    //             ]
-                    //         )
-                    // ),
                 ],
-                // 
-                // footers: {
-                //     default: new Footer({
-                //         children: [
-                //             new Table({
-                //                 width: {
-                //                     size: 10000,
-                //                     type: WidthType.DXA
-                //                 },
-                //                 rows: [
-                //                     new TableRow({
-                //                         children: [
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Manufacturer :" + dataOfFooter.Manufacture_Name.value
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             }),
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Sheet No : "
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             }),
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Test Agency : "
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             })
-                //                         ]
-                //                     }),
-                //                     new TableRow({
-                //                         children: [
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: ""
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             }),
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Document No: " + dataOfFooter.Document_No.value
-                //                                             }),                                                           
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             }),
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: ""
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             })
-                //                         ]
-                //                     }),
-                //                     new TableRow({
-                //                         children: [
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Name: " + dataOfFooter.Homologation_Engineer_Name.value
-                //                                             }),
-                //                                             new TextRun({
-                //                                                 text: "Designation:" + dataOfFooter.Engineer_Designation.value,
-                //                                                 break: 1
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             }),
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Date : "
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             }),
-                //                             new TableCell({
-                //                                 width: {
-                //                                     size: 3300,
-                //                                     WidthType: WidthType.DXA
-                //                                 },
-                //                                 children: [
-                //                                     new Paragraph({
-                //                                         style: "redColorText",
-                //                                         children: [
-                //                                             new TextRun({
-                //                                                 text: "Name: "
-                //                                             }),
-                //                                             new TextRun({
-                //                                                 text: "Designation: ",
-                //                                                 break: 1
-                //                                             })
-                //                                         ]
-                //                                     })
-                //                                 ]
-                //                             })
-                //                         ]
-                //                     })
-                //                 ]
-                //             }),
-                //             new Paragraph({
-                //                 children: [
-                //                     new TextRun({
-                //                         children: ["Page | ", PageNumber.CURRENT]
-                //                     })
-                //                 ],
-                //                 alignment: AlignmentType.RIGHT
-                //             })
-                //         ]
-                //     })
-                // }
+
+
+
+
                 footers: {
                     default: new Footer({
                         children: [
@@ -2952,7 +2533,8 @@ const formattedDate = today.toLocaleDateString("en-GB");
                                                         style: "redColorText",
                                                         children: [
                                                             new TextRun({
-                                                               text: `Date : ${formattedDate}`,
+                                                                // text: "Date : ",
+                                                                text: `Date : ${formattedDate}`,
                                                                 font: "Times New Roman",
                                                                 color: "#B22222" // Light Red color
                                                             })
@@ -3010,54 +2592,6 @@ const formattedDate = today.toLocaleDateString("en-GB");
     exportDoc(form1ADocument, "form1ADocument.docx");
 };
 
-// Converts Front, Rear, and Any Other data into row format for table generation
-// function generateTableData(dataList) {
-//     let dataRows = [];
-//     if (dataList && dataList.length >= 0) {
-//         dataList.forEach(currentData => {
-//             if (currentData && currentData.value !== undefined) {
-//                 const rimRow = new TableRow({
-//                     children: [
-//                         new TableCell({
-//                             width: {
-//                                 size: 1000,
-//                                 type: WidthType.DXA
-//                             },
-//                             children: [
-//                                 new Paragraph({
-//                                     style: "TableRowContent",
-//                                     children: [
-//                                         new TextRun({
-//                                             text: currentData.value || " "
-//                                         })
-//                                     ]
-//                                 })
-//                             ]
-//                         })
-//                     ]
-//                 });
-//                 dataRows.push(rimRow);
-//             }
-//         });
-//     }
-//     return dataRows;
-// }
-
-
-// function generateTableData(dataList) {
-//     if (Array.isArray(dataList) && dataList.length > 0) {
-//         // Extract 'Wheel_rim_size' or 'value' from each wheelRim and join them into a single string
-//         return dataList.map(wheelRim => 
-//             wheelRim?.Wheel_Rim_Size?.properties?.Wheel_rim_size?.value || 
-//             wheelRim?.value || 
-//             ""
-//         ).join(" ");
-//     } else {
-//         return ""; // Return an empty string if no data is available
-//     }
-// }
-
-
 function generateTableData(dataList) {
     if (Array.isArray(dataList) && dataList.length > 0) {
         // Extract 'Wheel_rim_size' or 'value' from each wheelRim
@@ -3076,6 +2610,8 @@ function generateTableData(dataList) {
         return ""; // Return an empty string if no data is available
     }
 }
+
+
 
 
 // export default generateForm1A;
