@@ -59,8 +59,12 @@ async function fetchAndProcessImage(footerData) {
   const dataOfFooterr = footerData.footerData.SealSign.properties;
   const fileName = dataOfFooterr.Upload_Seal.file_name;
   // const imageUrl = `https://bv-reg.com/api/files/downloads/${fileName}`; 
-const imageUrl = `http://localhost:3001/api/files/downloads/${fileName}`;
+// const imageUrl = `http://localhost:3001/api/files/downloads/${fileName}`;
   //   const imageUrl = `http://localhost:3007/api/files/downloads/${fileName}`;
+
+  const API_URL = process.env.REACT_APP_BASE_URL.replace(/\/$/, "");
+
+const imageUrl = `${API_URL}/files/downloads/${fileName}`;
   try {
     const response = await fetch(imageUrl);
     const blob = await response.blob();
