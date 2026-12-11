@@ -2928,43 +2928,44 @@ if (twoWheeler) {
      const today = new Date();
 const formattedDate = today.toLocaleDateString("en-GB");
   const form8Document = new Document({
-    styles: {
-      paragraphStyles: [
-        {
-          id: "table1Header",
-          name: "table1Header",
-          basedOn: "Normal",
-          run: {
-            size: "12pt",
-          },
-          paragraph: {
-            size: "12pt",
-            indent: {
-              left: "0.2cm",
-            },
-          },
+    
+styles: {
+  paragraphStyles: [
+    {
+      id: "table1Header",
+      name: "table1Header",
+      basedOn: "Normal",
+      run: {
+        size: 24,
+      },
+      paragraph: {
+        indent: {
+          left: 113,
         },
-        {
-          id: "paragrapgBold",
-          name: "paragrapgBold",
-          basedOn: "Normal",
-          run: {
-            bold: true,
-            size: "12pt",
-          },
-        },
-        {
-          id: "redColorText",
-          name: "redColorText",
-          basedOn: "Normal",
-          run: {
-            color: "#FF0000",
-            size: "11pt",
-            bold: true,
-          },
-        },
-      ],
+      },
     },
+    {
+      id: "paragrapgBold",
+      name: "paragrapgBold",
+      basedOn: "Normal",
+      run: {
+        bold: true,
+        size: 24,
+      },
+    },
+    {
+      id: "redColorText",
+      name: "redColorText",
+      basedOn: "Normal",
+      run: {
+        color: "#FF0000",
+        size: 22,
+        bold: true,
+      },
+    },
+  ],
+},
+
     sections: [
       {
         headers: {
@@ -2975,7 +2976,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                   new TextRun({
                     text: "Table 8 of AIS-007 (Revision 5)",
                     bold: true,
-                    size: "18pt",
+                    size: "36",
                   }),
                 ],
                 alignment: AlignmentType.CENTER,
@@ -3003,13 +3004,13 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "Rule No.",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             bold: true,
                             color: "#FF0000",
                             text: "C1",
-                            size: "12pt",
+                            size: 24,
                             break: 2,
                           }),
                         ],
@@ -3026,13 +3027,13 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Subject",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             bold: true,
                             color: "#FF0000",
-                            size: "12pt",
+                            size: 24,
                             break: 3,
                             text: "C2",
                           }),
@@ -3050,12 +3051,12 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "Name of the Manufacturer",
                           }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             break: 2,
                             text: "( Please give information for every supplier / vendor under the same para, separate lines )",
@@ -3063,7 +3064,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             color: "#FF0000",
-                            size: "12pt",
+                            size: 24,
                             break: 3,
                             text: "C3",
                           }),
@@ -3081,12 +3082,12 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "TAC No. / BIS License No / Test Report No. as applicable.(indicate validity date)",
                           }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             break: 2,
                             text: "(Application Ref No. allotted by concerned Test Agency,  If approval is in the process )",
@@ -3094,7 +3095,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             color: "#FF0000",
-                            size: "12pt",
+                            size: 24,
                             break: 3,
                             text: "C4",
                           }),
@@ -3112,14 +3113,14 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "Possible date of submission of required approval, if the same is in process",
                           }),
                           new TextRun({
                             bold: true,
                             color: "#FF0000",
-                            size: "12pt",
+                            size: 24,
                             break: 3,
                             text: "C5",
                           }),
@@ -3137,14 +3138,14 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "CoP Cert No. with validity date (where ever applicable)",
                           }),
                           new TextRun({
                             bold: true,
                             color: "#FF0000",
-                            size: "12pt",
+                            size: 24,
                             break: 3,
                             text: "C6",
                           }),
@@ -3167,7 +3168,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "95",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -3183,11 +3184,11 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Tyres",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             break: 2,
                             text: "(Compliance to IS 15633 / IS 15627/IS 15636)",
                           }),
@@ -3205,7 +3206,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -3223,7 +3224,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -3241,7 +3242,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -3259,7 +3260,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -3282,7 +3283,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -3302,7 +3303,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Front",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                         ],
@@ -3319,7 +3320,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: ftyreDataList.MakeList.join(","),
                           }),
@@ -3338,12 +3339,12 @@ const formattedDate = today.toLocaleDateString("en-GB");
                     //             style: "table1Header",
                     //             children: [
                     //               new TextRun({
-                    //                     size: "12pt",
+                    //                     size: 24,
                     //                     bold: true,
                     //                     text: "TAC No and Validity"
                     //                 }),
                     //                 new TextRun({
-                    //                     size: "12pt",
+                    //                     size: 24,
                     //                     bold: true,
                     //                     text: ftyreDataList.validityList.join(",")
                     //                 })
@@ -3358,7 +3359,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     ftyreDataList.validityList
@@ -3374,7 +3375,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       //   style: "table1Header",
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       bold: true,
                       //       text: ftyreDataList.validityList.join(", "),
                       //     }),
@@ -3385,7 +3386,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(ftyreDataList.validityList);
@@ -3421,7 +3422,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(
                                     ftyreDataList.possibleDateList
@@ -3435,7 +3436,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: ftyreDataList.possibleDateList.join(", "),
                           }),
@@ -3454,7 +3455,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                     //             style: "table1Header",
                     //             children: [
                     //                 new TextRun({
-                    //                     size: "12pt",
+                    //                     size: 24,
                     //                     bold: true,
                     //                     text: ftyreDataList.copCertList.join(",")
                     //                 })
@@ -3469,7 +3470,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(ftyreDataList.copCertList),
                                 }),
@@ -3481,7 +3482,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: ftyreDataList.copCertList.join(", "),
                           }),
@@ -3504,7 +3505,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -3520,7 +3521,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Rear",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                         ],
@@ -3537,7 +3538,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: rtyreDataList.MakeList.join(","),
                           }),
@@ -3556,7 +3557,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                     //             style: "table1Header",
                     //             children: [
                     //                 new TextRun({
-                    //                     size: "12pt",
+                    //                     size: 24,
                     //                     bold: true,
                     //                     text: rtyreDataList.validityList.join(",")
                     //                 })
@@ -3573,7 +3574,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text: getTACorBISHeader(
                                     rtyreDataList.validityList
@@ -3589,7 +3590,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       //   style: "table1Header",
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       bold: true,
                       //       text: rtyreDataList.validityList.join(", "),
                       //     }),
@@ -3599,7 +3600,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(rtyreDataList.validityList);
@@ -3635,7 +3636,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                     //             style: "table1Header",
                     //             children: [
                     //                 new TextRun({
-                    //                     size: "12pt",
+                    //                     size: 24,
                     //                     bold: true,
                     //                     text: rtyreDataList.possibleDateList.join(",")
                     //                 })
@@ -3651,7 +3652,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(
                                     rtyreDataList.possibleDateList
@@ -3665,7 +3666,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: rtyreDataList.possibleDateList.join(", "),
                           }),
@@ -3686,7 +3687,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(rtyreDataList.copCertList),
                                 }),
@@ -3698,7 +3699,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: rtyreDataList.copCertList.join(", "),
                           }),
@@ -3718,7 +3719,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                     children: [
                       new Paragraph({
                         children: [
-                          new TextRun({ bold: true, text: "", size: "12pt" }),
+                          new TextRun({ bold: true, text: "", size: 24 }),
                         ],
                       }),
                     ],
@@ -3730,7 +3731,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Spare wheel (as applicable)",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                         ],
@@ -3744,7 +3745,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: atyreDataList.MakeList.join(", "),
                           }),
@@ -3762,7 +3763,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     atyreDataList.validityList
@@ -3776,7 +3777,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       //   style: "table1Header",
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       bold: true,
                       //       text: atyreDataList.validityList.join(", "),
                       //     }),
@@ -3786,7 +3787,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(atyreDataList.validityList);
@@ -3821,7 +3822,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(
                                     atyreDataList.possibleDateList
@@ -3835,7 +3836,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: atyreDataList.possibleDateList.join(", "),
                           }),
@@ -3853,7 +3854,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(atyreDataList.copCertList),
                                 }),
@@ -3865,7 +3866,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: atyreDataList.copCertList.join(", "),
                           }),
@@ -3888,7 +3889,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "100",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -3904,27 +3905,27 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Safety Glass",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "Windscreen",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Side",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Rear",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "(For  3 & 4 Wheeler)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -3941,19 +3942,19 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: WindscreenDataList.suppNameList.join(","),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: SideglassDataList.suppNameList.join(","),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: RearglassDataList.suppNameList.join(","),
                           }),
@@ -3972,7 +3973,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(WindscreenDataList.tacNumberList),
                                 }),
@@ -3985,7 +3986,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(SideglassDataList.tacNumberList),
                                 }),
@@ -3998,7 +3999,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(RearglassDataList.tacNumberList),
                                 }),
@@ -4012,7 +4013,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(WindscreenDataList.tacNumberList);
@@ -4032,7 +4033,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(SideglassDataList.tacNumberList);
@@ -4052,7 +4053,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(RearglassDataList.tacNumberList);
@@ -4089,7 +4090,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(WindscreenDataList.possibleDateList),
                                 }),
@@ -4102,7 +4103,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(SideglassDataList.possibleDateList),
                                 }),
@@ -4115,7 +4116,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(RearglassDataList.possibleDateList),
                                 }),
@@ -4127,19 +4128,19 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: WindscreenDataList.possibleDateList.join(","),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: SideglassDataList.possibleDateList.join(","),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: RearglassDataList.possibleDateList.join(","),
                           }),
@@ -4160,7 +4161,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(WindscreenDataList.copCertList),
                                 }),
@@ -4173,7 +4174,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(SideglassDataList.copCertList),
                                 }),
@@ -4186,7 +4187,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(RearglassDataList.copCertList),
                                 }),
@@ -4198,19 +4199,19 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: WindscreenDataList.copCertList.join(","),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: SideglassDataList.copCertList.join(","),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: RearglassDataList.copCertList.join(","),
                           }),
@@ -4234,7 +4235,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "101",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -4250,27 +4251,27 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Windscreen Wiping System",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "Wiping System",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Washing System",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Wiper Blade",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "(For 3 & 4 Wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -4291,7 +4292,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                 //                 ...WindscreenWashingDataList.suppNameList,
                 //                 ...WindscreenWiperDataList.suppNameList,
                 //               ].join("\n\r"),                           
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -4333,7 +4334,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                 //                 ...WindscreenWashingDataList.tacNumberList,
                 //                 ...WindscreenWiperDataList.tacNumberList,
                 //               ].join("\n\r"),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -4348,7 +4349,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(WindscreenwipingDataList.tacNumberList),
                                 }),
@@ -4361,7 +4362,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(WindscreenWashingDataList.tacNumberList),
                                 }),
@@ -4374,7 +4375,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(WindscreenWiperDataList.tacNumberList),
                                 }),
@@ -4385,17 +4386,17 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       // new Paragraph({
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       text: WindscreenwipingDataList.tacNumberList.join(", "),
                       //     }),
                       //     new TextRun({
                       //       break: 1,
-                      //       size: "12pt",
+                      //       size: 24,
                       //       text: WindscreenWashingDataList.tacNumberList.join(", "),
                       //     }),
                       //     new TextRun({
                       //       break: 1,
-                      //       size: "12pt",
+                      //       size: 24,
                       //       text: WindscreenWiperDataList.tacNumberList.join(", "),
                       //     }),
                       //   ],
@@ -4403,7 +4404,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const label = getTACorBISHeader(WindscreenwipingDataList.tacNumberList);
                               return label.startsWith("BIS")
@@ -4422,7 +4423,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const label = getTACorBISHeader(WindscreenWashingDataList.tacNumberList);
                               return label.startsWith("BIS")
@@ -4441,7 +4442,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const label = getTACorBISHeader(WindscreenWiperDataList.tacNumberList);
                               return label.startsWith("BIS")
@@ -4481,7 +4482,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                 //                 ...WindscreenWashingDataList.possibleDateList,
                 //                 ...WindscreenWiperDataList.possibleDateList,
                 //               ].join("\n\r"),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -4497,7 +4498,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(WindscreenwipingDataList.possibleDateList),
                                 }),
@@ -4510,7 +4511,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(WindscreenWashingDataList.possibleDateList),
                                 }),
@@ -4523,7 +4524,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(WindscreenWiperDataList.possibleDateList),
                                 }),
@@ -4534,17 +4535,17 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: WindscreenwipingDataList.possibleDateList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             text: WindscreenWashingDataList.possibleDateList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             text: WindscreenWiperDataList.possibleDateList.join(", "),
                           }),
                         ],
@@ -4570,7 +4571,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                 //                 ...WindscreenWashingDataList.copCertList,
                 //                 ...WindscreenWiperDataList.copCertList,
                 //               ].join("\n\r"),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -4586,7 +4587,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(WindscreenwipingDataList.copCertList),
                                 }),
@@ -4599,7 +4600,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(WindscreenWashingDataList.copCertList),
                                 }),
@@ -4612,7 +4613,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(WindscreenWiperDataList.copCertList),
                                 }),
@@ -4623,17 +4624,17 @@ const formattedDate = today.toLocaleDateString("en-GB");
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: WindscreenwipingDataList.copCertList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             text: WindscreenWashingDataList.copCertList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             text: WindscreenWiperDataList.copCertList.join(", "),
                           }),
                         ],
@@ -4658,7 +4659,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           new TextRun({
                             bold: true,
                             text: "104",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -4674,22 +4675,22 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         children: [
                           new TextRun({
                             text: "Reflex Reflector",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "Front, White",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Rear, Red",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Side, Amber",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -4706,7 +4707,7 @@ const formattedDate = today.toLocaleDateString("en-GB");
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.frontWhiteList.MakeList.join(
                               ", "
@@ -4714,13 +4715,13 @@ const formattedDate = today.toLocaleDateString("en-GB");
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.rearRedList.MakeList.join(", "),
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.sideAmberList.MakeList.join(
                               ", "
@@ -4762,7 +4763,7 @@ new TableCell({
               style: "table1Header",
               children: [
                 new TextRun({
-                  size: "12pt",
+                  size: 24,
                   bold: true,
                   text: headerText,
                 }),
@@ -4848,7 +4849,7 @@ new TableCell({
                   style: "table1Header",
                   children: [
                     new TextRun({
-                      size: "12pt",
+                      size: 24,
                       bold: true,
                       text: header,
                     }),
@@ -4866,19 +4867,19 @@ new TableCell({
         style: "table1Header",
         children: [
           new TextRun({
-            size: "12pt",
+            size: 24,
             bold: true,
             text: reflDataList.frontWhiteList.possibleDateList.join(","),
           }),
           new TextRun({
             break: 1,
-            size: "12pt",
+            size: 24,
             bold: true,
             text: reflDataList.rearRedList.possibleDateList.join(","),
           }),
           new TextRun({
             break: 1,
-            size: "12pt",
+            size: 24,
             bold: true,
             text: reflDataList.sideAmberList.possibleDateList.join(","),
           }),
@@ -4911,7 +4912,7 @@ new TableCell({
                   style: "table1Header",
                   children: [
                     new TextRun({
-                      size: "12pt",
+                      size: 24,
                       bold: true,
                       text: header,
                     }),
@@ -4929,19 +4930,19 @@ new TableCell({
         style: "table1Header",
         children: [
           new TextRun({
-            size: "12pt",
+            size: 24,
             bold: true,
             text: reflDataList.frontWhiteList.copCertList.join(","),
           }),
           new TextRun({
             break: 1,
-            size: "12pt",
+            size: 24,
             bold: true,
             text: reflDataList.rearRedList.copCertList.join(","),
           }),
           new TextRun({
             break: 1,
-            size: "12pt",
+            size: 24,
             bold: true,
             text: reflDataList.sideAmberList.copCertList.join(","),
           }),
@@ -4966,7 +4967,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -4982,12 +4983,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG / LPG Kit",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "Components",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                             bold: true,
                           }),
@@ -5005,7 +5006,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5022,7 +5023,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5039,7 +5040,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5056,7 +5057,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5077,7 +5078,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5093,7 +5094,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Cylinder (as per Gas Cylinder Rule, 2004)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5109,7 +5110,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5126,7 +5127,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5143,7 +5144,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5160,7 +5161,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5181,7 +5182,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5197,7 +5198,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Cylinder Valve / Multi-Function Valve (as per Gas Cylinder Rule, 2004)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5213,7 +5214,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5230,7 +5231,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5247,7 +5248,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5264,7 +5265,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5285,7 +5286,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5301,7 +5302,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG / LPG Pressure Regulator",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5317,7 +5318,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5334,7 +5335,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5351,7 +5352,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5368,7 +5369,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5389,7 +5390,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5405,7 +5406,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG / LPG Gas Solenoid  Valve",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5421,7 +5422,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5438,7 +5439,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5455,7 +5456,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5472,7 +5473,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5493,7 +5494,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5509,7 +5510,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG / LPG Gas Air Mixer",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5525,7 +5526,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5542,7 +5543,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5559,7 +5560,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5576,7 +5577,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5597,7 +5598,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5613,7 +5614,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Petrol Solenoid valve",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5629,7 +5630,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5646,7 +5647,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5663,7 +5664,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5680,7 +5681,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5701,7 +5702,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5717,7 +5718,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG/LPG Rigid Pipe",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5733,7 +5734,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5750,7 +5751,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5767,7 +5768,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5784,7 +5785,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5805,7 +5806,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5821,7 +5822,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG/ LPG High Pressure Flexible Hose",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5837,7 +5838,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5854,7 +5855,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5871,7 +5872,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5888,7 +5889,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5909,7 +5910,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5925,7 +5926,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "CNG/ LPG Low Pressure Flexible Hose",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -5941,7 +5942,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5958,7 +5959,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5975,7 +5976,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -5992,7 +5993,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6013,7 +6014,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6029,7 +6030,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Electrical Fuses",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6045,7 +6046,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6062,7 +6063,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6079,7 +6080,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6096,7 +6097,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6117,7 +6118,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6133,7 +6134,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Ventilation Hose/ Conduit",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6149,7 +6150,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6166,7 +6167,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6183,7 +6184,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6200,7 +6201,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6221,7 +6222,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6237,7 +6238,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Electrical Wiring Harness",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6253,7 +6254,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6270,7 +6271,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6287,7 +6288,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6304,7 +6305,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6326,7 +6327,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6342,7 +6343,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Seat Upholstery, Roof, Side linings",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6358,7 +6359,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6375,7 +6376,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6392,7 +6393,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6409,7 +6410,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6431,7 +6432,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6447,7 +6448,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Non-moisture retaining Hard rubber for cylinder mounting (as applicable)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6463,7 +6464,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6480,7 +6481,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6497,7 +6498,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6514,7 +6515,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -6536,7 +6537,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "104-1",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6552,22 +6553,22 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Reflective Tape For 3 & 4-Wheelers",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "Front, White",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Rear, Red",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Side, Yellow",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -6584,7 +6585,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.frontWhiteListt.MakeList.join(
                               ", "
@@ -6592,13 +6593,13 @@ new TableCell({
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.rearRedListt.MakeList.join(", "),
                           }),
                           new TextRun({ break: 1 }),
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.sideAmberListt.MakeList.join(
                               ", "
@@ -6641,7 +6642,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: headerText,
                                   }),
@@ -6705,7 +6706,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: reflDataList.frontWhiteListt.possibleDateList.join(
                 //               ","
@@ -6713,7 +6714,7 @@ new TableCell({
                 //           }),
                 //           new TextRun({
                 //             break: 1,
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: reflDataList.rearRedListt.possibleDateList.join(
                 //               ","
@@ -6721,7 +6722,7 @@ new TableCell({
                 //           }),
                 //           new TextRun({
                 //             break: 1,
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: reflDataList.sideAmberListt.possibleDateList.join(
                 //               ","
@@ -6745,7 +6746,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(reflDataList.frontWhiteListt.possibleDateList),
                                 }),
@@ -6758,7 +6759,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(reflDataList.rearRedListt.possibleDateList),
                                 }),
@@ -6771,7 +6772,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(reflDataList.sideAmberListt.possibleDateList),
                                 }),
@@ -6785,19 +6786,19 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.frontWhiteListt.possibleDateList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.rearRedListt.possibleDateList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.sideAmberListt.possibleDateList.join(", "),
                           }),
@@ -6822,7 +6823,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(reflDataList.frontWhiteListt.copCertList),
                                 }),
@@ -6835,7 +6836,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(reflDataList.rearRedListt.copCertList),
                                 }),
@@ -6848,7 +6849,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(reflDataList.sideAmberListt.copCertList),
                                 }),
@@ -6862,19 +6863,19 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.frontWhiteListt.copCertList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.rearRedListt.copCertList.join(", "),
                           }),
                           new TextRun({
                             break: 1,
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: reflDataList.sideAmberListt.copCertList.join(", "),
                           }),
@@ -6899,7 +6900,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "104-D",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -6915,7 +6916,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear marking Plates for Heavy and long vehicles",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                         ],
@@ -6932,7 +6933,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -6950,7 +6951,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -6968,7 +6969,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -6986,7 +6987,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -7009,7 +7010,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "118",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7025,7 +7026,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Speed Limiter Installation Test Report as per AIS-018 (SLD / SLF)",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                         ],
@@ -7042,7 +7043,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7060,7 +7061,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7078,7 +7079,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7096,7 +7097,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -7119,7 +7120,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "119",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7135,12 +7136,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Horns(s)",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "Horn Installation (For all vehicles)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -7157,7 +7158,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: hornDataList.suppNameList.join("\n\r"),
                           }),
@@ -7175,7 +7176,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: hornDataList.validityList.join(","),
                 //           }),
@@ -7196,7 +7197,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(hornDataList.validityList),
                                 }),
@@ -7208,7 +7209,7 @@ new TableCell({
                       //   style: "table1Header",
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       bold: true,
                       //       text: hornDataList.validityList.join(", "),
                       //     }),
@@ -7219,7 +7220,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: (() => {
                               const label = getTACorBISHeader(hornDataList.validityList);
@@ -7253,7 +7254,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: hornDataList.possibleDateList.join(","),
                 //           }),
@@ -7274,7 +7275,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(hornDataList.possibleDateList),
                                 }),
@@ -7286,7 +7287,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: hornDataList.possibleDateList.join(", "),
                           }),
@@ -7305,7 +7306,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: hornDataList.copCertList.join(","),
                 //           }),
@@ -7326,7 +7327,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(hornDataList.copCertList),
                                 }),
@@ -7338,7 +7339,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: hornDataList.copCertList.join(", "),
                           }),
@@ -7363,7 +7364,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "123",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7379,12 +7380,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Pillion Hand Holds",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "(For all vehicles)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -7402,7 +7403,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: GrabHandleDataList.MakeList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7418,7 +7419,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -7435,7 +7436,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -7452,7 +7453,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -7474,7 +7475,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/1",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7490,12 +7491,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Automotive Bulbs",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                           new TextRun({
                             text: "( Mention category of bulb/s as per AIS-034 )",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -7512,7 +7513,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7530,7 +7531,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7548,7 +7549,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7566,7 +7567,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -7588,7 +7589,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7604,7 +7605,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Main Beam head Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7623,7 +7624,7 @@ new TableCell({
                             text: hlMainBeamDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7649,7 +7650,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       hlMainBeamDataList.tacNumberLampList.map((tac, idx) => 
@@ -7666,15 +7667,15 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: hlMainBeamDataList.tacNumberLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: hlMainBeamDataList.validityLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
@@ -7682,7 +7683,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = hlMainBeamDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${hlMainBeamDataList.validityLampList[idx] || ""}`
@@ -7719,7 +7720,7 @@ new TableCell({
                 //             text: hlMainBeamDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -7737,7 +7738,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(hlMainBeamDataList.possibleDateLampList),
                                 }),
@@ -7749,7 +7750,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlMainBeamDataList.possibleDateLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7766,7 +7767,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: hlMainBeamDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -7785,7 +7786,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(hlMainBeamDataList.copCertLampList),
                                 }),
@@ -7797,7 +7798,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlMainBeamDataList.copCertLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7819,7 +7820,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7835,7 +7836,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Dipped Beam Head Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7854,7 +7855,7 @@ new TableCell({
                             text: hlDipBeamDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -7870,15 +7871,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: hlDipBeamDataList.tacNumberLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: hlDipBeamDataList.validityLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -7901,7 +7902,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       hlDipBeamDataList.tacNumberLampList.map((tac, idx) =>
@@ -7918,22 +7919,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: hlDipBeamDataList.tacNumberLampList.join(","),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: hlDipBeamDataList.validityLampList.join(","),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = hlDipBeamDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${hlDipBeamDataList.validityLampList[idx] || ""}`
@@ -7969,7 +7970,7 @@ new TableCell({
                 //             text: hlDipBeamDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -7989,7 +7990,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getPossibleDateHeader(hlDipBeamDataList.possibleDateLampList),
                                   }),
@@ -8002,7 +8003,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlDipBeamDataList.possibleDateLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8019,7 +8020,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: hlDipBeamDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -8038,7 +8039,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(hlDipBeamDataList.copCertLampList),
                                   }),
@@ -8051,7 +8052,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlDipBeamDataList.copCertLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8072,7 +8073,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8088,7 +8089,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Daytime Running Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8104,7 +8105,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: dtRunnLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8125,7 +8126,7 @@ new TableCell({
               style: "table1Header",
               children: [
                 new TextRun({
-                  size: "12pt",
+                  size: 24,
                   bold: true,
                   text: getTACorBISHeader(dtRunnLampDataList.validityList),
                 }),
@@ -8140,7 +8141,7 @@ new TableCell({
     new Paragraph({
         children: [
           new TextRun({
-            size: "12pt",
+            size: 24,
             text: (() => {
               const label = getTACorBISHeader(dtRunnLampDataList.validityList);
               return label.startsWith("BIS")
@@ -8177,7 +8178,7 @@ new TableCell({
               style: "table1Header",
               children: [
                 new TextRun({
-                  size: "12pt",
+                  size: 24,
                   bold: true,
                   text: getPossibleDateHeader(dtRunnLampDataList.possibleDateList),
                 }),
@@ -8189,7 +8190,7 @@ new TableCell({
         children: [
           new TextRun({
             text: dtRunnLampDataList.possibleDateList.join(","),
-            size: "12pt",
+            size: 24,
           }),
         ],
       }),
@@ -8209,7 +8210,7 @@ new TableCell({
               style: "table1Header",
               children: [
                 new TextRun({
-                  size: "12pt",
+                  size: 24,
                   bold: true,
                   text: getCOPHeader(dtRunnLampDataList.copCertList),
                 }),
@@ -8221,7 +8222,7 @@ new TableCell({
         children: [
           new TextRun({
             text: dtRunnLampDataList.copCertList.join(","),
-            size: "12pt",
+            size: 24,
           }),
         ],
       }),
@@ -8244,7 +8245,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8260,7 +8261,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Cornering Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8276,7 +8277,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8292,7 +8293,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8308,7 +8309,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8324,7 +8325,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8344,7 +8345,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Position / parking lamp ",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8362,7 +8363,7 @@ new TableCell({
                             text: frontPosLampDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8387,7 +8388,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       frontPosLampDataList.tacNumberLampList.map(
@@ -8404,7 +8405,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = frontPosLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${frontPosLampDataList.validityLampList[idx] || ""}`
@@ -8446,7 +8447,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(frontPosLampDataList.possibleDateLampList),
                                 }),
@@ -8458,7 +8459,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: frontPosLampDataList.possibleDateLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8476,7 +8477,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(frontPosLampDataList.copCertLampList),
                                 }),
@@ -8488,7 +8489,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: frontPosLampDataList.copCertLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8511,7 +8512,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Fog Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8527,7 +8528,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8543,7 +8544,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8559,7 +8560,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8575,7 +8576,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8595,7 +8596,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8611,12 +8612,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Direction",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             break: 1,
                             text: "Indicator Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8634,7 +8635,7 @@ new TableCell({
                             text: fdIndLampDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8650,15 +8651,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: fdIndLampDataList.tacNumberLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: fdIndLampDataList.validityLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -8681,7 +8682,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     fdIndLampDataList.tacNumberLampList.map((tac, idx) =>
@@ -8697,22 +8698,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: fdIndLampDataList.tacNumberLampList.join(","),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: fdIndLampDataList.validityLampList.join(","),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = fdIndLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${fdIndLampDataList.validityLampList[idx] || ""}`
@@ -8748,7 +8749,7 @@ new TableCell({
                 //             text: fdIndLampDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -8767,7 +8768,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(fdIndLampDataList.possibleDateLampList),
                                 }),
@@ -8779,7 +8780,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: fdIndLampDataList.possibleDateLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8797,7 +8798,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: fdIndLampDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -8816,7 +8817,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(fdIndLampDataList.copCertLampList),
                                 }),
@@ -8828,7 +8829,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: fdIndLampDataList.copCertLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8850,7 +8851,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8866,7 +8867,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front End-out Marker Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8882,7 +8883,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8898,7 +8899,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8914,7 +8915,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8930,7 +8931,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8950,7 +8951,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8966,7 +8967,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Side Direction Indicator lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -8982,13 +8983,13 @@ new TableCell({
                         // children: [
                         //     new TextRun({
                         //         text: sdIndLampDataList.suppNameList.join("\n\r"),
-                        //         size: "12pt"
+                        //         size: 24
                         //     })
                         // ]
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9004,21 +9005,21 @@ new TableCell({
                         // children: [
                         //     new TextRun({
                         //         text: sdIndLampDataList.tacNumberList.join(","),
-                        //         size: "12pt"
+                        //         size: 24
                         //     }),
                         //     new TextRun({
                         //         text: " ",
-                        //         size: "12pt",
+                        //         size: 24,
                         //     }),
                         //     new TextRun({
                         //         text: sdIndLampDataList.validityList.join(","),
-                        //         size: "12pt"
+                        //         size: 24
                         //     }),
                         // ]
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9034,13 +9035,13 @@ new TableCell({
                         // children: [
                         //     new TextRun({
                         //         text: sdIndLampDataList.possibleDateList.join(","),
-                        //         size: "12pt"
+                        //         size: 24
                         //     })
                         // ]
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9056,13 +9057,13 @@ new TableCell({
                         // children: [
                         //     new TextRun({
                         //         text: sdIndLampDataList.copCertList.join(","),
-                        //         size: "12pt"
+                        //         size: 24
                         //     })
                         // ]
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9082,7 +9083,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9098,7 +9099,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Side Marker lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9114,7 +9115,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9130,7 +9131,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9146,7 +9147,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9162,7 +9163,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9182,7 +9183,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9198,7 +9199,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Stop Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9216,7 +9217,7 @@ new TableCell({
                             text: stopLampDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9232,15 +9233,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: stopLampDataList.tacNumberLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: stopLampDataList.validityLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9264,7 +9265,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       stopLampDataList.tacNumberLampList.map((tac, idx) =>
@@ -9281,22 +9282,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: stopLampDataList.tacNumberLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: stopLampDataList.validityLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = stopLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${stopLampDataList.validityLampList[idx] || ""}`
@@ -9332,7 +9333,7 @@ new TableCell({
                 //             text: stopLampDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9351,7 +9352,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(stopLampDataList.possibleDateLampList),
                                 }),
@@ -9363,7 +9364,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: stopLampDataList.possibleDateLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9380,7 +9381,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: stopLampDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9399,7 +9400,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(stopLampDataList.copCertLampList),
                                 }),
@@ -9411,7 +9412,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: stopLampDataList.copCertLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9432,7 +9433,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9448,7 +9449,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Direction indicator Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9466,7 +9467,7 @@ new TableCell({
                             text: rdIndLampDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9482,15 +9483,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rdIndLampDataList.tacNumberLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: rdIndLampDataList.validityLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9513,7 +9514,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       rdIndLampDataList.tacNumberLampList.map((tac, idx) =>
@@ -9530,15 +9531,15 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: rdIndLampDataList.tacNumberLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: rdIndLampDataList.validityLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
@@ -9546,7 +9547,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = rdIndLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${rdIndLampDataList.validityLampList[idx] || ""}`
@@ -9582,7 +9583,7 @@ new TableCell({
                 //             text: rdIndLampDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9601,7 +9602,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(rdIndLampDataList.possibleDateLampList),
                                 }),
@@ -9613,7 +9614,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rdIndLampDataList.possibleDateLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9630,7 +9631,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rdIndLampDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9649,7 +9650,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(rdIndLampDataList.copCertLampList),
                                 }),
@@ -9661,7 +9662,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rdIndLampDataList.copCertLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9682,7 +9683,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9698,7 +9699,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Position / Parking Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9716,7 +9717,7 @@ new TableCell({
                             text: rearPosLampDataList.suppNameLampList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9734,17 +9735,17 @@ new TableCell({
                 //             text: rearPosLampDataList.tacNumberLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: rearPosLampDataList.validityLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9767,7 +9768,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     rearPosLampDataList.tacNumberLampList.map((tac, idx) =>
@@ -9783,22 +9784,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: rearPosLampDataList.tacNumberLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: rearPosLampDataList.validityLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = rearPosLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${rearPosLampDataList.validityLampList[idx] || ""}`
@@ -9834,7 +9835,7 @@ new TableCell({
                 //             text: rearPosLampDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9853,7 +9854,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(rearPosLampDataList.possibleDateLampList),
                                 }),
@@ -9865,7 +9866,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rearPosLampDataList.possibleDateLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9882,7 +9883,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rearPosLampDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -9902,7 +9903,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(rearPosLampDataList.copCertLampList),
                                 }),
@@ -9914,7 +9915,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rearPosLampDataList.copCertLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9936,7 +9937,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9952,7 +9953,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Reversing Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9968,7 +9969,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: revLampDataList.suppNameLampList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -9984,15 +9985,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: revLampDataList.tacNumberLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: revLampDataList.validityLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -10015,7 +10016,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     revLampDataList.tacNumberLampList.map((tac, idx) =>
@@ -10031,22 +10032,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: revLampDataList.tacNumberLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: revLampDataList.validityLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = revLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${revLampDataList.validityLampList[idx] || ""}`
@@ -10082,7 +10083,7 @@ new TableCell({
                 //             text: revLampDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -10101,7 +10102,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(revLampDataList.possibleDateLampList),
                                 }),
@@ -10113,7 +10114,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: revLampDataList.possibleDateLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10130,7 +10131,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: revLampDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -10150,7 +10151,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(revLampDataList.copCertLampList),
                                 }),
@@ -10162,7 +10163,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: revLampDataList.copCertLampList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10183,7 +10184,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10199,7 +10200,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Fog Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10215,7 +10216,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10231,7 +10232,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10247,7 +10248,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10263,7 +10264,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10283,7 +10284,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10299,7 +10300,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Registration Plate Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10315,7 +10316,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rrpLampDataList.suppNameLampList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10331,15 +10332,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rrpLampDataList.tacNumberLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: rrpLampDataList.validityLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -10363,7 +10364,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       rrpLampDataList.tacNumberLampList.map((tac, idx) =>
@@ -10380,22 +10381,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: rrpLampDataList.tacNumberLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: rrpLampDataList.validityLampList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const combinedList = rrpLampDataList.tacNumberLampList.map((tac, idx) =>
                                 `${tac} ${rrpLampDataList.validityLampList[idx] || ""}`
@@ -10432,7 +10433,7 @@ new TableCell({
                 //             text: rrpLampDataList.possibleDateLampList.join(
                 //               ","
                 //             ),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -10452,7 +10453,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getPossibleDateHeader(rrpLampDataList.possibleDateLampList),
                                   }),
@@ -10465,7 +10466,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rrpLampDataList.possibleDateLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10482,7 +10483,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rrpLampDataList.copCertLampList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -10502,7 +10503,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(rrpLampDataList.copCertLampList),
                                   }),
@@ -10515,7 +10516,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rrpLampDataList.copCertLampList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10536,7 +10537,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10552,7 +10553,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear End-out Marker Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10568,7 +10569,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10584,7 +10585,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10600,7 +10601,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10616,7 +10617,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10636,7 +10637,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10652,7 +10653,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "High Mounted Stop Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10668,7 +10669,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10684,7 +10685,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10700,7 +10701,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10716,7 +10717,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "NA",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10737,7 +10738,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124(1)-5(b)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10753,7 +10754,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Requirements for behavior of steering mechanism of a vehicle in a Head-on collision",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10769,7 +10770,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10786,7 +10787,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10803,7 +10804,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10820,7 +10821,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10842,7 +10843,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124(1)-5(c)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10858,7 +10859,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Protection of Occupants in the event of an Offset Frontal collision",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10874,7 +10875,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10891,7 +10892,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10908,7 +10909,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10925,7 +10926,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10947,7 +10948,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124(1)-6(b)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10963,7 +10964,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Approval of vehicles with regard to the Protection of Occupants in the event of a Lateral collision",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -10979,7 +10980,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -10996,7 +10997,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11013,7 +11014,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11030,7 +11031,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11052,7 +11053,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124(1)-6(c)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11068,7 +11069,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Approval of vehicles with regard to the Protection of Pedestrian and other Vulnerable Road User in the event of a collision with a Motor vehicle",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11084,7 +11085,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11101,7 +11102,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11118,7 +11119,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11135,7 +11136,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11157,7 +11158,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124(1)-51",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11173,7 +11174,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Protective devices against unauthorized use for M & N category vehicles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11189,7 +11190,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11206,7 +11207,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11223,7 +11224,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11240,7 +11241,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11262,7 +11263,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124(1)-52",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11278,7 +11279,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Vehicle Alarm Systems and Immobilizers for M1 category, and N1 category (having GVW not more than 2 ton)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11294,7 +11295,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11311,7 +11312,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11328,7 +11329,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11345,7 +11346,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11367,7 +11368,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/2",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11382,8 +11383,8 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            text: "Hydraulic Brake Hose (For all vehicles  as applicable)",
-                            size: "12pt",
+                            text: "Hydraulic Brake Hose (For all vehicles,as applicable)",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11399,7 +11400,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: hydrBrkHoseDataList.suppNameList.join("\n\r"),
                           }),
@@ -11431,7 +11432,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     hydrBrkHoseDataList.tacNumberList.map((tac, idx) =>
@@ -11446,7 +11447,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(hydrBrkHoseDataList.tacNumberList).startsWith("BIS");
                   
@@ -11473,7 +11474,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: hydrBrkHoseDataList.possibleDateList.join(
                 //               ","
@@ -11496,7 +11497,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getPossibleDateHeader(hydrBrkHoseDataList.possibleDateList),
                                   }),
@@ -11509,7 +11510,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hydrBrkHoseDataList.possibleDateList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11526,7 +11527,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             bold: true,
                 //             text: hydrBrkHoseDataList.copCertList.join(","),
                 //           }),
@@ -11549,7 +11550,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(hydrBrkHoseDataList.copCertList),
                                   }),
@@ -11562,7 +11563,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hydrBrkHoseDataList.copCertList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11585,7 +11586,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/3",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11600,8 +11601,8 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            text: "Hydraulic Brake Fluid (For all vehicles  as applicable)",
-                            size: "12pt",
+                            text: "Hydraulic Brake Fluid (For all vehicles , as applicable)",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11617,7 +11618,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: BrakeFluidDataList.MakeList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11638,7 +11639,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text: getTACorBISHeader(BrakeFluidDataList.tacNumberList),
                               }),
@@ -11651,7 +11652,7 @@ new TableCell({
                     new Paragraph({                      
                       children: [
                         new TextRun({
-                          size: "12pt",
+                          size: 24,
                           bold: true,
                           text: (() => {
                             const label = getTACorBISHeader(BrakeFluidDataList.tacNumberList);
@@ -11685,7 +11686,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -11703,7 +11704,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -11726,7 +11727,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/5",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11742,26 +11743,26 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Steering Impact",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "Head Form Test",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Body Block Test",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "Crash Test",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "(For M1 category having GVW not more than 1500kg)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -11778,7 +11779,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11795,7 +11796,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11812,7 +11813,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11829,7 +11830,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11851,7 +11852,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/6",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11867,11 +11868,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Side Door Impact Test",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(For passenger cars)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -11888,7 +11889,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11905,7 +11906,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11922,7 +11923,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11939,7 +11940,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -11961,7 +11962,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/7",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11977,7 +11978,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Fuel Tank (Provide details in case of multiple capacities / suppliers)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -11993,7 +11994,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12010,7 +12011,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12027,7 +12028,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12044,7 +12045,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12066,7 +12067,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12082,16 +12083,16 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Fuel Tank (metallic) or ",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "Fuel Tank (plastic)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "(For Four Wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -12108,7 +12109,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12125,7 +12126,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12142,7 +12143,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12159,7 +12160,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12181,7 +12182,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/8",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12197,11 +12198,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Wheel Rims",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(For Four wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -12218,7 +12219,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -12236,7 +12237,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -12254,7 +12255,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -12272,7 +12273,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -12295,7 +12296,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/9",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12311,7 +12312,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Control Cables  (For two wheelers below 50 CC)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12327,7 +12328,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12344,7 +12345,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12361,7 +12362,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12378,7 +12379,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12400,7 +12401,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/10",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12416,7 +12417,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Pneumatic Coupling (For N category of vehicles)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12432,7 +12433,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12449,7 +12450,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12466,7 +12467,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12483,7 +12484,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12505,7 +12506,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/12",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12521,11 +12522,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Bus Window Retention",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(Only for Buses)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -12542,7 +12543,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12559,7 +12560,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12576,7 +12577,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12593,7 +12594,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12615,7 +12616,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/14",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12631,16 +12632,16 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Wheel Nuts /Bolts,",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "Wheel Caps / Hub Caps",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "(Only for Four Wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -12657,7 +12658,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12674,7 +12675,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12691,7 +12692,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12708,7 +12709,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12730,7 +12731,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/15",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12746,11 +12747,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Accelerator Control Systems",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(Only for Four Wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -12767,7 +12768,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12784,7 +12785,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12801,7 +12802,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12818,7 +12819,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12841,7 +12842,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/16",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12857,11 +12858,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Door Locks & Hinges",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(Only for Four Wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -12879,7 +12880,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12897,7 +12898,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12915,7 +12916,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12933,7 +12934,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -12954,7 +12955,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Door Hinges",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12974,7 +12975,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Door Hinges",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -12994,7 +12995,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Door Hinges",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13014,7 +13015,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Door Locks",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13034,7 +13035,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Door Lock",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13054,7 +13055,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Door Lock",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13075,7 +13076,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/17",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13091,11 +13092,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Hood Latch",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(For passenger cars)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -13112,7 +13113,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13129,7 +13130,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13146,7 +13147,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13163,7 +13164,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13186,7 +13187,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/20",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13202,11 +13203,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "i)  Lighting Signaling & Indicating  Systems",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(For 4 Wheelers)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -13224,7 +13225,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13242,7 +13243,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13260,7 +13261,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13278,7 +13279,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13299,7 +13300,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Head Lamp (Main Beam)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13319,7 +13320,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Head Lamp (Dipped Beam)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13339,7 +13340,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Position / Parking Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13359,7 +13360,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Cornering Lamp (if provided)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13381,7 +13382,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/20",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13397,7 +13398,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Direction Indicator",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13414,7 +13415,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -13433,7 +13434,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13451,7 +13452,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13469,7 +13470,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13490,7 +13491,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Fog lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13510,7 +13511,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Day-Time Running Lamp (if provided)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13530,7 +13531,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front end-out marker Lamp / Top Lights",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13550,7 +13551,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear end-out marker Lamp / Top Lights",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13570,7 +13571,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Stop Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13590,7 +13591,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Position / Parking Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13610,7 +13611,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Direction Indicator",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13630,7 +13631,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Reversing lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13650,7 +13651,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Fog lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13670,7 +13671,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "High mounted stop Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13690,7 +13691,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Registration Plate Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13710,7 +13711,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Side Direction Indicator Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13730,7 +13731,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Side Marker lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13750,7 +13751,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Head Lam Cleaning Device",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13770,7 +13771,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "ii) Lighting and Signaling Installation Requirements (for 4 wheelers)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13790,7 +13791,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Report No(s). for Base Model / Variants (if already issued)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13811,7 +13812,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/21",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13827,11 +13828,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Electromagnetic Radiation (EMI) (for all combinations of spark plug, ignition coil, HT cable, Ignition System, ECU and suppress cap)",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(For all vehicles)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -13848,7 +13849,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -13866,7 +13867,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -13884,7 +13885,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -13902,7 +13903,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -13925,7 +13926,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/22",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13941,7 +13942,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Towing Devices  (For 4 wheelers) as applicable",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -13957,7 +13958,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13974,7 +13975,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -13991,7 +13992,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -14008,7 +14009,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -14030,7 +14031,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/24",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14046,7 +14047,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Lighting and Signaling installation requirements for 2 & 3wheelers, including Trailers, semi-Trailers",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14062,7 +14063,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14080,7 +14081,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14098,7 +14099,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14116,7 +14117,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14139,7 +14140,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14155,11 +14156,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Report No(s). for Base Model / Variants",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(if already issued)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14175,7 +14176,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14193,7 +14194,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14211,7 +14212,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14229,7 +14230,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14252,7 +14253,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/25",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14268,11 +14269,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Fuel Tank for 2 & 3wheelers",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "(metallic or Non-Metallic)   (Indicate Nominal capacity) ",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14288,7 +14289,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -14305,7 +14306,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -14322,7 +14323,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -14339,7 +14340,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -14361,7 +14362,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/32",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14377,7 +14378,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Lighting and light signaling devices for 2 wheelers, 3 wheelers and their trailers and semi-trailers.",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14393,7 +14394,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14411,7 +14412,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14429,7 +14430,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14447,7 +14448,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14469,7 +14470,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "",
                           }),
@@ -14487,7 +14488,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Head Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14503,16 +14504,16 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlMainBeamDataList.suppNameList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             break: 1,
                             text: " ",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: hlDipBeamDataList.suppNameList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14554,7 +14555,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: headerText,
                                   }),
@@ -14586,7 +14587,7 @@ new TableCell({
                                   }).join(", ")
                                 : hlMainBeamDataList.tacNumberList.map((tac, i) => `${tac} ${hlMainBeamDataList.validityList[i] || ""}`).join(", ");
                             })(),
-                            size: "12pt",
+                            size: 24,
                           }),
                       
                           new TextRun({ break: 1 }),
@@ -14608,7 +14609,7 @@ new TableCell({
                                   }).join(", ")
                                 : hlDipBeamDataList.tacNumberList.map((tac, i) => `${tac} ${hlDipBeamDataList.validityList[i] || ""}`).join(", ");
                             })(),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       })
@@ -14636,7 +14637,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: mainHeader,
                                 }),
@@ -14649,7 +14650,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: dipHeader,
                                 }),
@@ -14663,12 +14664,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlMainBeamDataList.possibleDateList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             break: 1,
                             text: hlDipBeamDataList.possibleDateList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14695,7 +14696,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: mainHeader,
                                 }),
@@ -14708,7 +14709,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: dipHeader,
                                 }),
@@ -14722,12 +14723,12 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: hlMainBeamDataList.copCertList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             break: 1,
                             text: hlDipBeamDataList.copCertList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14748,7 +14749,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14764,7 +14765,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Position / Parking Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14782,7 +14783,7 @@ new TableCell({
                             text: frontPosLampDataList.suppNameList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14806,7 +14807,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     frontPosLampDataList.tacNumberList.map((tac, idx) => `${tac} ${frontPosLampDataList.validityList[idx] || ""}`)
@@ -14821,7 +14822,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(frontPosLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -14853,7 +14854,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(frontPosLampDataList.possibleDateList),
                                 }),
@@ -14866,7 +14867,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: frontPosLampDataList.possibleDateList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14887,7 +14888,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(frontPosLampDataList.copCertList),
                                   }),
@@ -14900,7 +14901,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: frontPosLampDataList.copCertList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14922,7 +14923,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14938,7 +14939,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Direction Indicator",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14954,7 +14955,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: fdIndLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -14977,7 +14978,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       fdIndLampDataList.tacNumberList.map((tac, idx) => `${tac} ${fdIndLampDataList.validityList[idx] || ""}`)
@@ -14993,7 +14994,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(fdIndLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -15026,7 +15027,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getPossibleDateHeader(fdIndLampDataList.possibleDateList),
                                   }),
@@ -15039,7 +15040,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: fdIndLampDataList.possibleDateList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15061,7 +15062,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(fdIndLampDataList.copCertList),
                                   }),
@@ -15074,7 +15075,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: fdIndLampDataList.copCertList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15097,7 +15098,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15113,7 +15114,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Stop Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15129,7 +15130,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: stopLampDataList.suppNameList.join("\n\r"),
                           }),
                         ],
@@ -15156,7 +15157,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       stopLampDataList.tacNumberList.map((tac, idx) => 
@@ -15174,7 +15175,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(stopLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -15206,7 +15207,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getPossibleDateHeader(stopLampDataList.possibleDateList),
                                   }),
@@ -15219,7 +15220,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: stopLampDataList.possibleDateList.join(","),
                           }),
                         ],
@@ -15242,7 +15243,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(stopLampDataList.copCertList),
                                   }),
@@ -15255,7 +15256,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: stopLampDataList.copCertList.join(","),
                           }),
                         ],
@@ -15279,7 +15280,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15295,7 +15296,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Position / Parking Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15311,7 +15312,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rearPosLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                         
@@ -15338,7 +15339,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getTACorBISHeader(
                                       rearPosLampDataList.tacNumberList.map((tac, idx) => 
@@ -15355,7 +15356,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(rearPosLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -15388,7 +15389,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getPossibleDateHeader(rearPosLampDataList.possibleDateList),
                                   }),
@@ -15401,7 +15402,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rearPosLampDataList.possibleDateList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15423,7 +15424,7 @@ new TableCell({
                                 style: "table1Header",
                                 children: [
                                   new TextRun({
-                                    size: "12pt",
+                                    size: 24,
                                     bold: true,
                                     text: getCOPHeader(rearPosLampDataList.copCertList),
                                   }),
@@ -15436,7 +15437,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rearPosLampDataList.copCertList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15458,7 +15459,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15474,7 +15475,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Direction Indicator",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15490,7 +15491,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rdIndLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15506,15 +15507,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rdIndLampDataList.tacNumberList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: rdIndLampDataList.validityList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -15535,7 +15536,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     rdIndLampDataList.tacNumberList.map((tac, idx) => `${tac} ${rdIndLampDataList.validityList[idx] || ""}`)
@@ -15549,22 +15550,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: rdIndLampDataList.tacNumberList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: rdIndLampDataList.validityList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(rdIndLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -15591,7 +15592,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rdIndLampDataList.possibleDateList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -15612,7 +15613,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(
                                     rdIndLampDataList.possibleDateList
@@ -15626,7 +15627,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rdIndLampDataList.possibleDateList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15643,7 +15644,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rdIndLampDataList.copCertList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -15662,7 +15663,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(rdIndLampDataList.copCertList),
                                 }),
@@ -15674,7 +15675,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rdIndLampDataList.copCertList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15696,7 +15697,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15712,11 +15713,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Reversing Lamp for 3 Wheeler",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: " ",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15732,7 +15733,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: revLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15755,7 +15756,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     revLampDataList.tacNumberList.map((tac, idx) => 
@@ -15771,7 +15772,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(revLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -15802,7 +15803,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(revLampDataList.possibleDateList),
                                 }),
@@ -15814,7 +15815,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: revLampDataList.possibleDateList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15835,7 +15836,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(revLampDataList.copCertList),
                                 }),
@@ -15847,7 +15848,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: revLampDataList.copCertList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15868,7 +15869,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15884,7 +15885,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear Registration Plate Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15900,7 +15901,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rrpLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -15916,15 +15917,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rrpLampDataList.tacNumberList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: rrpLampDataList.validityList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -15947,7 +15948,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     rrpLampDataList.tacNumberList.map((tac, idx) =>
@@ -15963,7 +15964,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(rrpLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -15990,7 +15991,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rrpLampDataList.possibleDateList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -16009,7 +16010,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(rrpLampDataList.possibleDateList),
                                 }),
@@ -16021,7 +16022,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rrpLampDataList.possibleDateList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16038,7 +16039,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: rrpLampDataList.copCertList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -16058,7 +16059,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(rrpLampDataList.copCertList),
                                 }),
@@ -16070,7 +16071,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: rrpLampDataList.copCertList.join(","),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16091,7 +16092,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16107,7 +16108,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Side Direction Indicator Lamp",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16123,7 +16124,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: sdIndLampDataList.suppNameList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16139,15 +16140,15 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: sdIndLampDataList.tacNumberList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: " ",
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //           new TextRun({
                 //             text: sdIndLampDataList.validityList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -16170,7 +16171,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(
                                     sdIndLampDataList.tacNumberList.map(
@@ -16186,22 +16187,22 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: sdIndLampDataList.tacNumberList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: " ",
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //     new TextRun({
                       //       text: sdIndLampDataList.validityList.join(", "),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(sdIndLampDataList.tacNumberList).startsWith("BIS");
                       
@@ -16228,7 +16229,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: sdIndLampDataList.possibleDateList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -16247,7 +16248,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(sdIndLampDataList.possibleDateList),
                                 }),
@@ -16259,7 +16260,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: sdIndLampDataList.possibleDateList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16276,7 +16277,7 @@ new TableCell({
                 //         children: [
                 //           new TextRun({
                 //             text: sdIndLampDataList.copCertList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -16295,7 +16296,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(sdIndLampDataList.copCertList),
                                 }),
@@ -16307,7 +16308,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: sdIndLampDataList.copCertList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16330,7 +16331,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/33",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16346,7 +16347,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Spray Suppression System Installation test report as per AIS-013",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16363,7 +16364,7 @@ new TableCell({
                           new TextRun({
                             // text: SpraySuppressionDataList.suppNameList.join("\n\r"),
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16380,7 +16381,7 @@ new TableCell({
                           new TextRun({
                             // text: SpraySuppressionDataList.MakeList.join("\n\r"),
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16396,7 +16397,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -16414,7 +16415,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -16437,7 +16438,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/34",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16453,7 +16454,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Drivers field of vision for M1 category of vehicles. ",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16469,7 +16470,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16486,7 +16487,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16503,7 +16504,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16520,7 +16521,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16542,7 +16543,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/35",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16558,7 +16559,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Survival space for protection of occupants in a cab.",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16574,7 +16575,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16591,7 +16592,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16608,7 +16609,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16625,7 +16626,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16647,7 +16648,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/36",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16663,7 +16664,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Strength of superstructure of passenger vehicles.",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16679,7 +16680,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16696,7 +16697,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16713,7 +16714,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16730,7 +16731,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16752,7 +16753,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/37",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16768,7 +16769,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Flammability requirements for M3 category vehicles with more than 22 passengers.",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16784,7 +16785,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16801,7 +16802,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16818,7 +16819,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16835,7 +16836,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16857,7 +16858,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/38",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16873,7 +16874,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Interior fittings for M1 category",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16889,7 +16890,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16906,7 +16907,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16923,7 +16924,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16940,7 +16941,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -16962,7 +16963,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/39",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16978,7 +16979,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Windscreen wiping system requirements for 3 wheelers",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -16994,7 +16995,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17011,7 +17012,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17028,7 +17029,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17045,7 +17046,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17067,7 +17068,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/42",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17083,7 +17084,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Handholds for L5, M & N category vehicles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17099,7 +17100,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17116,7 +17117,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17133,7 +17134,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17150,7 +17151,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17172,7 +17173,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/43",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17188,7 +17189,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Wheel Rims for L category vehicles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17213,14 +17214,14 @@ new TableCell({
                                 new TextRun({
                                   text: "Front Wheel Rim",
                                   bold: true,
-                                  size: "12pt",
+                                  size: 24,
                                 }),
                               ]
                             : []),
                           new TextRun({
                             break: 1,
                             text: FWheelRimDataList.MakeList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
 
                           // Rear Wheel Rim (separate paragraph)
@@ -17232,14 +17233,14 @@ new TableCell({
                                 new TextRun({
                                   text: "Rear Wheel Rim",
                                   bold: true,
-                                  size: "12pt",
+                                  size: 24,
                                 }),
                               ]
                             : []),
                           new TextRun({
                             break: 1,
                             text: RWheelRimDataList.MakeList.join(", "),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17268,7 +17269,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text:
                                   "Front Wheel Rim " +
@@ -17312,7 +17313,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text:
                                   "Rear Wheel Rim " +
@@ -17360,7 +17361,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text:
                                   "Front Wheel Rim " +
@@ -17378,7 +17379,7 @@ new TableCell({
                             children: [
                               new TextRun({
                                 text: FWheelRimDataList.possibleDateList.join(", "),
-                                size: "12pt",
+                                size: 24,
                               }),
                             ],
                           }),
@@ -17393,7 +17394,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text:
                                   "Rear Wheel Rim " +
@@ -17411,7 +17412,7 @@ new TableCell({
                             children: [
                               new TextRun({
                                 text: RWheelRimDataList.possibleDateList.join(", "),
-                                size: "12pt",
+                                size: 24,
                               }),
                             ],
                           }),
@@ -17435,7 +17436,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text:
                                   "Front Wheel Rim " +
@@ -17453,7 +17454,7 @@ new TableCell({
                             children: [
                               new TextRun({
                                 text: FWheelRimDataList.copCertList.join(", "),
-                                size: "12pt",
+                                size: 24,
                               }),
                             ],
                           }),
@@ -17468,7 +17469,7 @@ new TableCell({
                             style: "table1Header",
                             children: [
                               new TextRun({
-                                size: "12pt",
+                                size: 24,
                                 bold: true,
                                 text:
                                   "Rear Wheel Rim " +
@@ -17486,7 +17487,7 @@ new TableCell({
                             children: [
                               new TextRun({
                                 text: RWheelRimDataList.copCertList.join(", "),
-                                size: "12pt",
+                                size: 24,
                               }),
                             ],
                           }),
@@ -17511,7 +17512,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/44",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17527,7 +17528,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Protective Devices for L category vehicles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17543,7 +17544,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: HandleLockDataList.MakeList.join("\n\r"),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17562,7 +17563,7 @@ new TableCell({
                 //             //     ? "NA"
                 //             //     : " ",
                 //             text: HandleLockDataList.tacNumberList.join(","),
-                //             size: "12pt",
+                //             size: 24,
                 //           }),
                 //         ],
                 //       }),
@@ -17582,7 +17583,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(HandleLockDataList.tacNumberList),
                                 }),
@@ -17594,14 +17595,14 @@ new TableCell({
                       //   children: [
                       //     new TextRun({
                       //       text: HandleLockDataList.tacNumberList.join("\n\r"),
-                      //       size: "12pt",
+                      //       size: 24,
                       //     }),
                       //   ],
                       // }),
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(HandleLockDataList.tacNumberList).startsWith("BIS");
                               return HandleLockDataList.tacNumberList
@@ -17626,7 +17627,7 @@ new TableCell({
                 //         // style: "paragrapgBold",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             // bold: true,
                 //             // text: ""
                 //             text: HandleLockDataList.possibleDateList.join(","),
@@ -17648,7 +17649,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(HandleLockDataList.possibleDateList),
                                 }),
@@ -17659,7 +17660,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: HandleLockDataList.possibleDateList.join(","),
                           }),
                         ],
@@ -17677,7 +17678,7 @@ new TableCell({
                 //         // style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             // bold: true,
                 //             // text: ""
                 //             text: HandleLockDataList.copCertList.join(","),
@@ -17699,7 +17700,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(HandleLockDataList.copCertList),
                                 }),
@@ -17710,7 +17711,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: HandleLockDataList.copCertList.join(","),
                           }),
                         ],
@@ -17733,7 +17734,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/46",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17749,7 +17750,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Defrost & Demist Systems for M1 category vehicles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17765,7 +17766,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17782,7 +17783,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17799,7 +17800,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17816,7 +17817,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -17838,7 +17839,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/48",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17854,7 +17855,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Spray Suppression test for 2-Wheelers",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17872,7 +17873,7 @@ new TableCell({
                             text: SpraySuppressionDataList.MakeList.join(
                               "\n\r"
                             ),
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -17888,7 +17889,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             // bold: true,
                 //             text: SpraySuppressionDataList.tacNumberList.join(
                 //               "\n\r"
@@ -17911,7 +17912,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(SpraySuppressionDataList.tacNumberList),
                                 }),
@@ -17922,7 +17923,7 @@ new TableCell({
                       // new Paragraph({
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       text: SpraySuppressionDataList.tacNumberList.join("\n\r"),
                       //     }),
                       //   ],
@@ -17930,7 +17931,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(SpraySuppressionDataList.tacNumberList).startsWith("BIS");
                               return SpraySuppressionDataList.tacNumberList
@@ -17954,7 +17955,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             // bold: true,
                 //             text: SpraySuppressionDataList.possibleDateList.join(
                 //               "\n\r"
@@ -17977,7 +17978,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(SpraySuppressionDataList.possibleDateList),
                                 }),
@@ -17988,7 +17989,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: SpraySuppressionDataList.possibleDateList.join("\n\r"),
                           }),
                         ],
@@ -18006,7 +18007,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             // bold: true,
                 //             text: SpraySuppressionDataList.copCertList.join(
                 //               "\n\r"
@@ -18030,7 +18031,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(SpraySuppressionDataList.copCertList),
                                 }),
@@ -18041,7 +18042,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: SpraySuppressionDataList.copCertList.join("\n\r"),
                           }),
                         ],
@@ -18064,7 +18065,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/49",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18080,7 +18081,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Traction Battery used in Battery Operated Vehicles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18096,7 +18097,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: TractionBatterypackDataList.suppNameList.join(
                               "\n\r"
                             ),
@@ -18115,7 +18116,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             text: TractionBatterypackDataList.tacNumberList.join(
                 //               ","
                 //             ),
@@ -18137,7 +18138,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(TractionBatterypackDataList.tacNumberList),
                                 }),
@@ -18148,7 +18149,7 @@ new TableCell({
                       // new Paragraph({
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       text: TractionBatterypackDataList.tacNumberList.join(","),
                       //     }),
                       //   ],
@@ -18156,7 +18157,7 @@ new TableCell({
                       new Paragraph({
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(TractionBatterypackDataList.tacNumberList).startsWith("BIS");
                               return TractionBatterypackDataList.tacNumberList
@@ -18180,7 +18181,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             text: TractionBatterypackDataList.possibleDateList.join(
                 //               "\n\r"
                 //             ),
@@ -18202,7 +18203,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getPossibleDateHeader(TractionBatterypackDataList.possibleDateList),
                                 }),
@@ -18214,7 +18215,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: TractionBatterypackDataList.possibleDateList.join("\n\r"),
                           }),
                         ],
@@ -18232,7 +18233,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             text: TractionBatterypackDataList.copCertList.join(
                 //               "\n\r"
                 //             ),
@@ -18254,7 +18255,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(TractionBatterypackDataList.copCertList),
                                 }),
@@ -18266,7 +18267,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: TractionBatterypackDataList.copCertList.join("\n\r"),
                           }),
                         ],
@@ -18289,7 +18290,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "124/1A",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18305,7 +18306,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Vehicle Rear Under run Protection And Lateral Protection (For four wheelers)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18321,7 +18322,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18338,7 +18339,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18355,7 +18356,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18372,7 +18373,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18394,7 +18395,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "125/1A",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18410,7 +18411,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Safety Belt and Safety Belt Anchorages (For four wheelers)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18426,7 +18427,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18443,7 +18444,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18460,7 +18461,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18477,7 +18478,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -18499,7 +18500,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "125/C (7)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18515,7 +18516,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "FDAS/FDSS,FAS/FPS for Buses.",
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                           }),
                         ],
@@ -18532,7 +18533,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -18550,7 +18551,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -18568,7 +18569,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -18586,7 +18587,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             bold: true,
                             text: "NA",
                           }),
@@ -18609,7 +18610,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "125/(2)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18625,11 +18626,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Rear View Mirror and Rear View Mirror Installation Requirements as per AIS-002",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "( For all vehicles as referred in AIS-001 )",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18645,7 +18646,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "",
                           }),
                         ],
@@ -18662,7 +18663,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             text: rearViewMirrorsDataList.tacNumberList.join(
                 //               ","
                 //             ),
@@ -18682,7 +18683,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: "",
                                 }),
@@ -18692,7 +18693,7 @@ new TableCell({
                       //   style: "table1Header",
                       //   children: [
                       //     new TextRun({
-                      //       size: "12pt",
+                      //       size: 24,
                       //       text: rearViewMirrorsDataList.tacNumberList.join(","),
                       //     }),
                       //   ],
@@ -18701,7 +18702,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "",
                            
                           }),
@@ -18721,7 +18722,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             text: rearViewMirrorsDataList.possibleDateList.join(
                 //               ","
                 //             ),
@@ -18742,7 +18743,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: "",
                                 }),
@@ -18752,7 +18753,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "",
                           }),
                         ],
@@ -18770,7 +18771,7 @@ new TableCell({
                 //         style: "table1Header",
                 //         children: [
                 //           new TextRun({
-                //             size: "12pt",
+                //             size: 24,
                 //             text: rearViewMirrorsDataList.copCertList.join(","),
                 //           }),
                 //         ],
@@ -18788,7 +18789,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: "",
                                 }),
@@ -18798,7 +18799,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "",
                           }),
                         ],
@@ -18820,7 +18821,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18836,7 +18837,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Interior Mirror (Class-I )",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18852,7 +18853,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18868,7 +18869,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18884,7 +18885,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18900,7 +18901,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18920,7 +18921,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18936,7 +18937,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Main Mirror large ( Class-II)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18952,7 +18953,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18968,7 +18969,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -18984,7 +18985,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19000,7 +19001,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19020,7 +19021,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19036,7 +19037,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Main Mirror small ( Class-III)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19052,7 +19053,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19068,7 +19069,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19084,7 +19085,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19100,7 +19101,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19120,7 +19121,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19136,7 +19137,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Wide Angle Mirror ( Class-IV)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19152,7 +19153,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19168,7 +19169,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19184,7 +19185,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19200,7 +19201,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19220,7 +19221,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19236,7 +19237,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Close proximity Mirror (Class-V)",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19252,7 +19253,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19268,7 +19269,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19284,7 +19285,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19300,7 +19301,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19320,7 +19321,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19336,7 +19337,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Front Mirror ( Class-VI )",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19352,7 +19353,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19368,7 +19369,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19384,7 +19385,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19400,7 +19401,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19420,7 +19421,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19436,7 +19437,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Mirrors for L category vehicle with bodywork  (Class-VII )",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19452,7 +19453,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: rearViewMirrorsDataList.suppNameList.join(
                               "\n\r"
                             ),
@@ -19473,7 +19474,7 @@ new TableCell({
                                style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getTACorBISHeader(rearViewMirrorsDataList.tacNumberList),
                                 }),
@@ -19485,7 +19486,7 @@ new TableCell({
                     style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: (() => {
                               const isBIS = getTACorBISHeader(rearViewMirrorsDataList.tacNumberList).startsWith("BIS");
                               return rearViewMirrorsDataList.tacNumberList
@@ -19510,7 +19511,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                           size: "12pt", 
+                           size: 24, 
                            bold:true,
                            text: getPossibleDateHeader(rearViewMirrorsDataList.possibleDateList),
                             
@@ -19523,7 +19524,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: rearViewMirrorsDataList.possibleDateList.join(","),
                           }),
                         ],
@@ -19542,7 +19543,7 @@ new TableCell({
                               style: "table1Header",
                               children: [
                                 new TextRun({
-                                  size: "12pt",
+                                  size: 24,
                                   bold: true,
                                   text: getCOPHeader(rearViewMirrorsDataList.copCertList),
                                 }),
@@ -19554,7 +19555,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: rearViewMirrorsDataList.copCertList.join(","),
                           }),
                         ],
@@ -19577,7 +19578,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "125/1C",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19593,11 +19594,11 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Seat Size, Anchorages and Head Restraints",
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "( For four wheelers )",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -19614,7 +19615,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19631,7 +19632,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19648,7 +19649,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19665,7 +19666,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19687,7 +19688,7 @@ new TableCell({
                           new TextRun({
                             bold: true,
                             text: "138",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19703,7 +19704,7 @@ new TableCell({
                         children: [
                           new TextRun({
                             text: "Warning Triangles",
-                            size: "12pt",
+                            size: 24,
                           }),
                         ],
                       }),
@@ -19719,7 +19720,7 @@ new TableCell({
                         style: "paragrapgBold",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19736,7 +19737,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19753,7 +19754,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19770,7 +19771,7 @@ new TableCell({
                         style: "table1Header",
                         children: [
                           new TextRun({
-                            size: "12pt",
+                            size: 24,
                             text: "NA",
                           }),
                         ],
@@ -19797,21 +19798,21 @@ new TableCell({
                           new TextRun({
                             text: "Note:",
                             bold: true,
-                            size: "12pt",
+                            size: 24,
                           }),
                           new TextRun({
                             text: "Please enclose copies for TAC / CoP / BIS License / ECE Certificate / Test Reports wherever required by the testing agency.",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
-                            text: "Fill all the columns. If any clause is not applicable, mention NA in corresponding column.  Do not keep it blank.",
-                            size: "12pt",
+                            text: "Fill all the columns. If any clause is not applicable, mention NA in corresponding column.  Do not keep it blank.",
+                            size: 24,
                             break: 1,
                           }),
                           new TextRun({
                             text: "In case samples are submitted to testing agency, please provide Reference No. if the approval is in process.)",
-                            size: "12pt",
+                            size: 24,
                             break: 1,
                           }),
                         ],
@@ -19821,7 +19822,7 @@ new TableCell({
                 ],
               }),
             ],
-            size: "12pt",
+            size: 24,
           }),
         ],
         footers: {
@@ -19838,7 +19839,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3000,
-                          WidthType: WidthType.DXA,
+                          Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19847,7 +19848,7 @@ new TableCell({
                               new TextRun({
                                 text: "Manufacturer :" + manufacturer_Name,
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                             ],
                           }),
@@ -19857,7 +19858,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3025,
-                          WidthType: WidthType.DXA,
+                        Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19866,7 +19867,7 @@ new TableCell({
                               new TextRun({
                                 text: "Sheet No : ",
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                             ],
                           }),
@@ -19875,7 +19876,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3000,
-                          WidthType: WidthType.DXA,
+                          Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19884,7 +19885,7 @@ new TableCell({
                               new TextRun({
                                 text: "Test Agency : ",
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                             ],
                           }),
@@ -19911,7 +19912,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3025,
-                          WidthType: WidthType.DXA,
+                          Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19922,7 +19923,7 @@ new TableCell({
                                   "Document No: " +
                                   dataOfFooter.Document_No.value,
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                             ],
                           }),
@@ -19931,7 +19932,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3000,
-                          WidthType: WidthType.DXA,
+                          Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19951,7 +19952,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3000,
-                          WidthType: WidthType.DXA,
+                          Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19961,12 +19962,12 @@ new TableCell({
                                 // text: "Name: " + dataOfFooter.Homologation_Engineer_Name.value,
                                 text: "Name: " + homologation_Engg_Name,
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                               new TextRun({
                                 text: "Designation:",
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                                 break: 1,
                               }),
                             ],
@@ -19976,7 +19977,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3025,
-                          WidthType: WidthType.DXA,
+                        Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -19985,7 +19986,7 @@ new TableCell({
                               new TextRun({
                                  text: `Date : ${formattedDate}`,
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                             ],
                           }),
@@ -19994,7 +19995,7 @@ new TableCell({
                       new TableCell({
                         width: {
                           size: 3000,
-                          WidthType: WidthType.DXA,
+                          Type: WidthType.DXA,
                         },
                         children: [
                           new Paragraph({
@@ -20003,12 +20004,12 @@ new TableCell({
                               new TextRun({
                                 text: "Name: ",
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                               }),
                               new TextRun({
                                 text: "Designation: ",
                                 font: "Times New Roman",
-                                color: "#B22222", // Light Red color
+                                color: "B22222", // Light Red color
                                 break: 1,
                               }),
                             ],
@@ -20020,17 +20021,15 @@ new TableCell({
                 ],
               }),
               new Paragraph({
-                children: [
-                  new TextRun({
-                    children: ["Page | ", PageNumber.CURRENT],
-                    font: "Times New Roman",
-                    style: {
-                      color: "#B22222", // Firebrick red
-                    },
-                  }),
-                ],
-                alignment: AlignmentType.RIGHT,
-              }),
+  children: [
+    new TextRun({
+      children: ["Page | ", PageNumber.CURRENT],
+      font: "Times New Roman",
+      color: "B22222",
+    }),
+  ],
+  alignment: AlignmentType.RIGHT,
+}),
             ],
           }),
         },
